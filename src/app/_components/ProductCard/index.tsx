@@ -18,7 +18,7 @@ export function ProductCard({
       style={{
         borderRadius: 8,
         padding: 16,
-        border: highlight ? "2px solid red" : "1px solid #e5e7eb",
+        border: highlight ? "2px solid #0ea5e9" : "1px solid #e5e7eb",
         boxShadow: highlight
           ? "0 10px 25px rgba(56,189,248,0.25)"
           : "0 4px 10px rgba(15,23,42,0.08)",

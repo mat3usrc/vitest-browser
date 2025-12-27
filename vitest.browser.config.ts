@@ -27,17 +27,6 @@ export default defineConfig({
           },
         },
       ],
-      // expect: {
-      //   toMatchScreenshot: {
-      //     comparatorName: "pixelmatch",
-      //     comparatorOptions: {
-      //       // diferença de cor por pixel (0 = muito estrito, 1 = muito frouxo)
-      //       // threshold: 0, // ou 0.15 se tiver mais ruído
-      //       // % máxima de pixels diferentes
-      //       allowedMismatchedPixelRatio: 0.002, // 0.5%
-      //     },
-      //   },
-      // },
     },
   },
 });
